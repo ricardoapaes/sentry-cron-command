@@ -13,6 +13,7 @@ services:
         PHP_VERSION: ${PHP_VERSION:-74}
     environment:
       - GITHUB_TOKEN=$GITHUB_TOKEN
+      - SENTRY_DSN=$SENTRY_DSN
     volumes:
       - ./:/var/www/public/
     networks:
