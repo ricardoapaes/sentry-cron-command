@@ -1,5 +1,5 @@
 {
-	"name": "like/composer-empty",
+	"name": "sentry-cron-command",
 	"dockerComposeFile": [
 		"../docker-compose.yml"
 	],
@@ -15,7 +15,8 @@
 				"eamodio.gitlens",
 				"mhutchie.git-graph",
 				"junstyle.php-cs-fixer",
-				"janbn.git-last-commit-message"
+				"janbn.git-last-commit-message",
+				"seatonjiang.gitmoji-vscode"
 			]
 		}
 	}
